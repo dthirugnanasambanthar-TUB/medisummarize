@@ -325,12 +325,6 @@ medisummarize/
 
 ---
 
-## What I Learned
-
-*[Your section — write this yourself]*
-
----
-
 ## Limitations & Known Issues
 
 - Negation handling: semantic search cannot reliably distinguish "penicillin allergy" from "no known penicillin allergy" — a known limitation of embedding-based retrieval in clinical NLP
